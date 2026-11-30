@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:25:51.018Z",
+  "updated": "2026-11-30T00:59:45.207Z",
   "standings": {
     "main": [
       {
@@ -276,18 +276,18 @@
         "move": -4
       },
       {
+        "mgr": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "gw": 64,
+        "total": 715,
+        "move": 7
+      },
+      {
         "mgr": "Gajendra Khand",
         "team": "Gajendra united",
         "gw": 64,
         "total": 713,
-        "move": 8
-      },
-      {
-        "mgr": "Lavesh Punjabi",
-        "team": "Punjabi United",
-        "gw": 62,
-        "total": 713,
-        "move": 6
+        "move": 7
       },
       {
         "mgr": "Jevesh Vatvani",
@@ -397,8 +397,8 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 30,
-        "total": 636,
+        "gw": 32,
+        "total": 638,
         "move": -1
       },
       {
@@ -553,8 +553,8 @@
       {
         "mgr": "Lavesh Punjabi",
         "team": "Punjabi United",
-        "gw": 62,
-        "total": 713,
+        "gw": 64,
+        "total": 715,
         "move": 3
       },
       {
@@ -595,8 +595,8 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 30,
-        "total": 636,
+        "gw": 32,
+        "total": 638,
         "move": 0
       }
     ]
