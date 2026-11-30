@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:39:41.794Z",
+  "updated": "2026-11-30T23:01:59.155Z",
   "standings": {
     "main": [
       {
@@ -26,9 +26,9 @@
       {
         "mgr": "Akshay Melwani",
         "team": "Test",
-        "gw": 50,
-        "total": 796,
-        "move": -2
+        "gw": 52,
+        "total": 798,
+        "move": -1
       },
       {
         "mgr": "Bharat Lakhwani",
@@ -52,25 +52,25 @@
         "move": -1
       },
       {
+        "mgr": "Chiraag Keswani",
+        "team": "Ckeswani's XI",
+        "gw": 53,
+        "total": 783,
+        "move": 0
+      },
+      {
         "mgr": "Gautam Vassanmal",
         "team": "GV9",
         "gw": 63,
         "total": 782,
-        "move": 5
+        "move": 4
       },
       {
         "mgr": "Prashant Chainani",
         "team": "HighOnHouse",
         "gw": 54,
         "total": 780,
-        "move": 1
-      },
-      {
-        "mgr": "Chiraag Keswani",
-        "team": "Ckeswani's XI",
-        "gw": 49,
-        "total": 779,
-        "move": -2
+        "move": 0
       },
       {
         "mgr": "Rahul Nanwani",
@@ -362,8 +362,8 @@
       {
         "mgr": "Ashwin Mulani",
         "team": "Balon D'orgu",
-        "gw": 40,
-        "total": 669,
+        "gw": 49,
+        "total": 678,
         "move": 1
       },
       {
@@ -397,22 +397,22 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 32,
-        "total": 638,
+        "gw": 35,
+        "total": 641,
         "move": -1
       },
       {
         "mgr": "Anoop Vaswani",
         "team": "Beer Kings",
-        "gw": 56,
-        "total": 635,
+        "gw": 57,
+        "total": 636,
         "move": 0
       },
       {
         "mgr": "Sanjev Rama",
         "team": "Jippy's",
-        "gw": 54,
-        "total": 620,
+        "gw": 55,
+        "total": 621,
         "move": 0
       }
     ],
@@ -595,8 +595,8 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 32,
-        "total": 638,
+        "gw": 35,
+        "total": 641,
         "move": 0
       }
     ]
@@ -617,7 +617,11 @@
       "team": "Londonal FC",
       "pts": 290
     },
-    null,
+    {
+      "winner": "Joanda Febrian",
+      "team": "DBM FC",
+      "pts": 192
+    },
     null,
     null,
     null,
@@ -626,6 +630,12 @@
     null
   ],
   "motw": [
+    {
+      "gw": 12,
+      "pts": 69,
+      "winner": "Nikk Kadbet",
+      "team": "Anfield Legends"
+    },
     {
       "gw": 11,
       "pts": 52,
