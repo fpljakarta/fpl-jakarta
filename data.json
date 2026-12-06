@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:41:47.320Z",
+  "updated": "2026-12-06T05:16:08.251Z",
   "standings": {
     "main": [
       {
@@ -411,8 +411,8 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 33,
-        "total": 715,
+        "gw": 32,
+        "total": 714,
         "move": -1
       }
     ],
@@ -595,8 +595,8 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 33,
-        "total": 715,
+        "gw": 32,
+        "total": 714,
         "move": 0
       }
     ]
