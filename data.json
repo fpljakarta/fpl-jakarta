@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:56:15.700Z",
+  "updated": "2026-12-07T14:38:07.264Z",
   "standings": {
     "main": [
       {
@@ -395,25 +395,25 @@
         "move": 0
       },
       {
+        "mgr": "Gaurav Yadav",
+        "team": "Quantom of Tzolis",
+        "gw": 52,
+        "total": 734,
+        "move": 1
+      },
+      {
         "mgr": "Sanjev Rama",
         "team": "Jippy's",
-        "gw": 71,
-        "total": 729,
-        "move": 2
+        "gw": 74,
+        "total": 732,
+        "move": 1
       },
       {
         "mgr": "Anoop Vaswani",
         "team": "Beer Kings",
         "gw": 33,
         "total": 729,
-        "move": -1
-      },
-      {
-        "mgr": "Gaurav Yadav",
-        "team": "Quantom of Tzolis",
-        "gw": 45,
-        "total": 727,
-        "move": -1
+        "move": -2
       }
     ],
     "hs": [
@@ -595,8 +595,8 @@
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 45,
-        "total": 727,
+        "gw": 52,
+        "total": 734,
         "move": 0
       }
     ]
@@ -630,6 +630,12 @@
     null
   ],
   "motw": [
+    {
+      "gw": 14,
+      "pts": 87,
+      "winner": "S M",
+      "team": "I Know Nothing"
+    },
     {
       "gw": 13,
       "pts": 72,
