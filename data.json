@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:27:59.335Z",
+  "updated": "2026-12-19T22:42:00.614Z",
   "standings": {
     "main": [
       {
@@ -185,18 +185,18 @@
         "move": 6
       },
       {
+        "mgr": "Joanda Febrian",
+        "team": "DBM FC",
+        "gw": 60,
+        "total": 968,
+        "move": 1
+      },
+      {
         "mgr": "Win Win",
         "team": "Kalimasada FC",
         "gw": 52,
         "total": 967,
-        "move": 0
-      },
-      {
-        "mgr": "Joanda Febrian",
-        "team": "DBM FC",
-        "gw": 59,
-        "total": 967,
-        "move": 0
+        "move": -1
       },
       {
         "mgr": "Karan Khosla",
