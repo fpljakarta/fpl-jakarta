@@ -1,110 +1,117 @@
 {
-  "updated": "2026-12-27T17:14:03.506Z",
+  "updated": "2026-12-27T21:46:11.656Z",
   "standings": {
     "main": [
       {
         "mgr": "Sanchit Suri",
         "team": "WinterisHere!",
-        "gw": 63,
-        "total": 1191,
+        "gw": 65,
+        "total": 1193,
         "move": 0
-      },
-      {
-        "mgr": "Bharat Lakhwani",
-        "team": "Bpl",
-        "gw": 79,
-        "total": 1146,
-        "move": 4
       },
       {
         "mgr": "Prashant Chainani",
         "team": "HighOnHouse",
-        "gw": 85,
-        "total": 1144,
-        "move": 5
+        "gw": 93,
+        "total": 1152,
+        "move": 6
+      },
+      {
+        "mgr": "Bharat Lakhwani",
+        "team": "Bpl",
+        "gw": 80,
+        "total": 1147,
+        "move": 3
       },
       {
         "mgr": "Paras Lalwani",
         "team": "FC Pain Chaud",
-        "gw": 80,
-        "total": 1139,
+        "gw": 82,
+        "total": 1141,
         "move": 5
       },
       {
         "mgr": "Draking Ngaditono",
         "team": "Enerzy",
-        "gw": 67,
-        "total": 1136,
+        "gw": 70,
+        "total": 1139,
         "move": -1
       },
       {
         "mgr": "Akshay Melwani",
         "team": "Test",
-        "gw": 67,
-        "total": 1136,
+        "gw": 70,
+        "total": 1139,
         "move": -1
-      },
-      {
-        "mgr": "Rahul Nanwani",
-        "team": "Rahul Nanwani FC",
-        "gw": 57,
-        "total": 1132,
-        "move": -5
       },
       {
         "mgr": "Gautam Vassanmal",
         "team": "GV9",
-        "gw": 58,
-        "total": 1129,
-        "move": -5
+        "gw": 64,
+        "total": 1135,
+        "move": -4
       },
       {
-        "mgr": "Nitin Nathani",
-        "team": "Untouchables",
-        "gw": 50,
-        "total": 1114,
-        "move": -2
+        "mgr": "Rahul Nanwani",
+        "team": "Rahul Nanwani FC",
+        "gw": 60,
+        "total": 1135,
+        "move": -5
       },
       {
         "mgr": "S M",
         "team": "I Know Nothing",
-        "gw": 60,
-        "total": 1112,
-        "move": 1
+        "gw": 65,
+        "total": 1117,
+        "move": 2
+      },
+      {
+        "mgr": "Nitin Nathani",
+        "team": "Untouchables",
+        "gw": 53,
+        "total": 1117,
+        "move": -2
       },
       {
         "mgr": "Siddarth Kaul",
         "team": "sidskids",
-        "gw": 59,
-        "total": 1112,
+        "gw": 62,
+        "total": 1115,
         "move": -1
       },
       {
         "mgr": "Neeraj Narwani",
         "team": "Gampang Bro",
-        "gw": 65,
-        "total": 1111,
+        "gw": 68,
+        "total": 1114,
         "move": 1
       },
       {
         "mgr": "Xerxis Desai",
         "team": "Bay City Ballers",
-        "gw": 61,
-        "total": 1103,
+        "gw": 63,
+        "total": 1105,
         "move": 2
+      },
+      {
+        "mgr": "Chiraag Keswani",
+        "team": "Ckeswani's XI",
+        "gw": 57,
+        "total": 1104,
+        "move": -2
       },
       {
         "mgr": "Rishabh Mehta",
         "team": "PepMasterclass",
         "gw": 75,
         "total": 1102,
-        "move": 4
+        "move": 3
       },
       {
-        "mgr": "Chiraag Keswani",
-        "team": "Ckeswani's XI",
-        "gw": 51,
-        "total": 1098,
+        "mgr": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "gw": 53,
+        "total": 1099,
         "move": -3
       },
       {
@@ -112,307 +119,300 @@
         "team": "Les Intouchables",
         "gw": 75,
         "total": 1097,
-        "move": 4
-      },
-      {
-        "mgr": "Nikk Kadbet",
-        "team": "Anfield Legends",
-        "gw": 65,
-        "total": 1092,
-        "move": 0
-      },
-      {
-        "mgr": "Kunal Manwani",
-        "team": "Kloppite_6",
-        "gw": 45,
-        "total": 1091,
-        "move": -5
+        "move": 3
       },
       {
         "mgr": "Rayan Hamza",
         "team": "Zarks",
-        "gw": 56,
-        "total": 1090,
-        "move": -3
+        "gw": 62,
+        "total": 1096,
+        "move": -2
+      },
+      {
+        "mgr": "Nikk Kadbet",
+        "team": "Anfield Legends",
+        "gw": 67,
+        "total": 1094,
+        "move": -2
       },
       {
         "mgr": "Karan Khosla",
         "team": "Jinja's Safari",
-        "gw": 77,
-        "total": 1089,
+        "gw": 80,
+        "total": 1092,
         "move": 4
-      },
-      {
-        "mgr": "Hitesh Mahbubani",
-        "team": "Goalbusters",
-        "gw": 56,
-        "total": 1081,
-        "move": -2
       },
       {
         "mgr": "Kevin Raymond",
         "team": "Gunners United",
-        "gw": 55,
-        "total": 1075,
+        "gw": 67,
+        "total": 1087,
+        "move": 2
+      },
+      {
+        "mgr": "Hitesh Mahbubani",
+        "team": "Goalbusters",
+        "gw": 61,
+        "total": 1086,
+        "move": -3
+      },
+      {
+        "mgr": "Joanda Febrian",
+        "team": "DBM FC",
+        "gw": 80,
+        "total": 1077,
+        "move": 7
+      },
+      {
+        "mgr": "Prashan Harjani",
+        "team": "Pineapple Delight",
+        "gw": 65,
+        "total": 1074,
         "move": 1
       },
       {
         "mgr": "Neel Dadlani",
         "team": "NDFC",
-        "gw": 51,
-        "total": 1071,
-        "move": -2
+        "gw": 53,
+        "total": 1073,
+        "move": -4
       },
       {
         "mgr": "Amrit Lakhiani",
         "team": "Pomfriterole FC",
         "gw": 66,
         "total": 1070,
-        "move": 3
-      },
-      {
-        "mgr": "Joanda Febrian",
-        "team": "DBM FC",
-        "gw": 72,
-        "total": 1069,
-        "move": 5
-      },
-      {
-        "mgr": "Indar Dhaliwal",
-        "team": "Daylight Brobbery",
-        "gw": 47,
-        "total": 1067,
-        "move": -4
+        "move": 1
       },
       {
         "mgr": "Vishal Lakhiani",
         "team": "Vish Fish",
-        "gw": 77,
-        "total": 1067,
-        "move": 5
+        "gw": 79,
+        "total": 1069,
+        "move": 4
       },
       {
-        "mgr": "Prashan Harjani",
-        "team": "Pineapple Delight",
-        "gw": 57,
-        "total": 1066,
-        "move": -3
+        "mgr": "Indar Dhaliwal",
+        "team": "Daylight Brobbery",
+        "gw": 48,
+        "total": 1068,
+        "move": -6
       },
       {
         "mgr": "Win Win",
         "team": "Kalimasada FC",
-        "gw": 64,
-        "total": 1062,
+        "gw": 67,
+        "total": 1065,
         "move": 0
       },
       {
         "mgr": "Abhishek Keswani",
         "team": "Usual Suspects",
-        "gw": 52,
-        "total": 1058,
+        "gw": 59,
+        "total": 1065,
         "move": -4
       },
       {
         "mgr": "Sherwin Lee",
         "team": "soteriapsalms",
-        "gw": 50,
-        "total": 1049,
+        "gw": 56,
+        "total": 1055,
         "move": -3
-      },
-      {
-        "mgr": "Jevesh Vatvani",
-        "team": "YNWA",
-        "gw": 59,
-        "total": 1049,
-        "move": 0
       },
       {
         "mgr": "Prakash Mahtani",
         "team": "400K Redemption Arc",
-        "gw": 76,
-        "total": 1048,
-        "move": 5
+        "gw": 80,
+        "total": 1052,
+        "move": 6
+      },
+      {
+        "mgr": "Jevesh Vatvani",
+        "team": "YNWA",
+        "gw": 62,
+        "total": 1052,
+        "move": 0
       },
       {
         "mgr": "Juzer Saify",
         "team": "JS FC",
-        "gw": 70,
-        "total": 1046,
+        "gw": 74,
+        "total": 1050,
         "move": 0
       },
       {
         "mgr": "Rohan Kalwani",
         "team": "-4 Builds Carrickter",
-        "gw": 59,
-        "total": 1043,
+        "gw": 65,
+        "total": 1049,
         "move": -2
       },
       {
         "mgr": "Sagar Sadarangani",
         "team": "cole me palmer",
-        "gw": 75,
-        "total": 1042,
+        "gw": 81,
+        "total": 1048,
         "move": 3
-      },
-      {
-        "mgr": "Sanjay Morani",
-        "team": "Xisco Inferno FC",
-        "gw": 62,
-        "total": 1035,
-        "move": 0
-      },
-      {
-        "mgr": "Edward Angkasa",
-        "team": "Juvenalis",
-        "gw": 57,
-        "total": 1035,
-        "move": -3
       },
       {
         "mgr": "Dayne De Melo",
         "team": "Gross Misconduct",
-        "gw": 69,
-        "total": 1032,
-        "move": 1
+        "gw": 77,
+        "total": 1040,
+        "move": 3
+      },
+      {
+        "mgr": "Edward Angkasa",
+        "team": "Juvenalis",
+        "gw": 60,
+        "total": 1038,
+        "move": -3
+      },
+      {
+        "mgr": "Sanjay Morani",
+        "team": "Xisco Inferno FC",
+        "gw": 64,
+        "total": 1037,
+        "move": -2
       },
       {
         "mgr": "Suraj Topandasani",
         "team": "Londonal FC",
-        "gw": 49,
-        "total": 1022,
+        "gw": 53,
+        "total": 1026,
         "move": -4
-      },
-      {
-        "mgr": "Ashwin Mulani",
-        "team": "Balon D'orgu",
-        "gw": 64,
-        "total": 1020,
-        "move": 4
-      },
-      {
-        "mgr": "Rachman Witarlan",
-        "team": "FC Milanello",
-        "gw": 58,
-        "total": 1020,
-        "move": 0
       },
       {
         "mgr": "Jonathan Lobo",
         "team": "Jonathan's Team",
-        "gw": 54,
-        "total": 1016,
-        "move": -2
+        "gw": 62,
+        "total": 1024,
+        "move": 0
+      },
+      {
+        "mgr": "Rachman Witarlan",
+        "team": "FC Milanello",
+        "gw": 62,
+        "total": 1024,
+        "move": 0
+      },
+      {
+        "mgr": "Ashwin Mulani",
+        "team": "Balon D'orgu",
+        "gw": 66,
+        "total": 1022,
+        "move": 2
       },
       {
         "mgr": "Sagar Paleja",
         "team": "Jai Shree Krishna",
-        "gw": 49,
-        "total": 1009,
+        "gw": 57,
+        "total": 1017,
         "move": -1
       },
       {
         "mgr": "Hitesh Singh",
         "team": "Not Too Xabi",
-        "gw": 55,
-        "total": 1006,
+        "gw": 63,
+        "total": 1014,
         "move": 1
+      },
+      {
+        "mgr": "Mohit Mirpuri",
+        "team": "LION CITY BALLERS",
+        "gw": 61,
+        "total": 1009,
+        "move": 1
+      },
+      {
+        "mgr": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "gw": 71,
+        "total": 1004,
+        "move": 4
       },
       {
         "mgr": "Gajendra Khand",
         "team": "Gajendra united",
         "gw": 59,
         "total": 1003,
-        "move": 2
-      },
-      {
-        "mgr": "Lavesh Punjabi",
-        "team": "Punjabi United",
-        "gw": 68,
-        "total": 1001,
-        "move": 4
+        "move": 0
       },
       {
         "mgr": "Deepu Narwani",
         "team": "FC BOSS THA",
-        "gw": 32,
-        "total": 992,
-        "move": -5
-      },
-      {
-        "mgr": "Mohit Mirpuri",
-        "team": "LION CITY BALLERS",
-        "gw": 43,
-        "total": 991,
-        "move": -2
+        "gw": 40,
+        "total": 1000,
+        "move": -6
       },
       {
         "mgr": "Ajay Yeleswaram",
         "team": "Relegated",
-        "gw": 47,
-        "total": 984,
+        "gw": 52,
+        "total": 989,
         "move": -1
       },
       {
         "mgr": "Jasvin Seera",
         "team": "Seera Squad",
-        "gw": 75,
-        "total": 983,
+        "gw": 77,
+        "total": 985,
         "move": 2
       },
       {
         "mgr": "Michael Kenneth",
         "team": "Pool4life",
-        "gw": 45,
-        "total": 978,
+        "gw": 47,
+        "total": 980,
         "move": -2
-      },
-      {
-        "mgr": "Snehanshu Gupta",
-        "team": "Snaydoooo",
-        "gw": 51,
-        "total": 955,
-        "move": 1
       },
       {
         "mgr": "M Suudi",
         "team": "Cakdes FPL",
-        "gw": 35,
-        "total": 954,
-        "move": -2
+        "gw": 54,
+        "total": 973,
+        "move": -1
+      },
+      {
+        "mgr": "Snehanshu Gupta",
+        "team": "Snaydoooo",
+        "gw": 62,
+        "total": 966,
+        "move": 0
+      },
+      {
+        "mgr": "Gaurav Yadav",
+        "team": "Quantom of Tzolis",
+        "gw": 57,
+        "total": 944,
+        "move": 1
       },
       {
         "mgr": "Jeremy Oberoi",
         "team": "Next Season FC",
         "gw": 51,
         "total": 944,
-        "move": 0
-      },
-      {
-        "mgr": "Gaurav Yadav",
-        "team": "Quantom of Tzolis",
-        "gw": 49,
-        "total": 936,
-        "move": 0
+        "move": -1
       },
       {
         "mgr": "joachim chia",
         "team": "brotatogyokeres",
-        "gw": 46,
-        "total": 925,
+        "gw": 55,
+        "total": 934,
         "move": 0
       },
       {
         "mgr": "Sanjev Rama",
         "team": "Jippy's",
-        "gw": 58,
-        "total": 895,
+        "gw": 63,
+        "total": 900,
         "move": 1
       },
       {
         "mgr": "Anoop Vaswani",
         "team": "Beer Kings",
-        "gw": 45,
-        "total": 885,
+        "gw": 49,
+        "total": 889,
         "move": -1
       }
     ],
@@ -420,71 +420,78 @@
       {
         "mgr": "Sanchit Suri",
         "team": "WinterisHere!",
-        "gw": 63,
-        "total": 1191,
+        "gw": 65,
+        "total": 1193,
         "move": 0
       },
       {
         "mgr": "Prashant Chainani",
         "team": "HighOnHouse",
-        "gw": 85,
-        "total": 1144,
+        "gw": 93,
+        "total": 1152,
         "move": 1
       },
       {
         "mgr": "Gautam Vassanmal",
         "team": "GV9",
-        "gw": 58,
-        "total": 1129,
+        "gw": 64,
+        "total": 1135,
         "move": -1
       },
       {
         "mgr": "S M",
         "team": "I Know Nothing",
-        "gw": 60,
-        "total": 1112,
+        "gw": 65,
+        "total": 1117,
         "move": 0
       },
       {
         "mgr": "Neeraj Narwani",
         "team": "Gampang Bro",
-        "gw": 65,
-        "total": 1111,
+        "gw": 68,
+        "total": 1114,
         "move": 0
       },
       {
         "mgr": "Xerxis Desai",
         "team": "Bay City Ballers",
-        "gw": 61,
-        "total": 1103,
+        "gw": 63,
+        "total": 1105,
         "move": 1
+      },
+      {
+        "mgr": "Kunal Manwani",
+        "team": "Kloppite_6",
+        "gw": 53,
+        "total": 1099,
+        "move": -2
       },
       {
         "mgr": "Charles Lesmana",
         "team": "Les Intouchables",
         "gw": 75,
         "total": 1097,
-        "move": 2
+        "move": 1
       },
       {
         "mgr": "Nikk Kadbet",
         "team": "Anfield Legends",
-        "gw": 65,
-        "total": 1092,
-        "move": 0
-      },
-      {
-        "mgr": "Kunal Manwani",
-        "team": "Kloppite_6",
-        "gw": 45,
-        "total": 1091,
-        "move": -4
+        "gw": 67,
+        "total": 1094,
+        "move": -1
       },
       {
         "mgr": "Karan Khosla",
         "team": "Jinja's Safari",
-        "gw": 77,
-        "total": 1089,
+        "gw": 80,
+        "total": 1092,
+        "move": 0
+      },
+      {
+        "mgr": "Prashan Harjani",
+        "team": "Pineapple Delight",
+        "gw": 65,
+        "total": 1074,
         "move": 0
       },
       {
@@ -492,111 +499,104 @@
         "team": "Pomfriterole FC",
         "gw": 66,
         "total": 1070,
-        "move": 1
+        "move": 0
       },
       {
         "mgr": "Vishal Lakhiani",
         "team": "Vish Fish",
-        "gw": 77,
-        "total": 1067,
-        "move": 2
-      },
-      {
-        "mgr": "Prashan Harjani",
-        "team": "Pineapple Delight",
-        "gw": 57,
-        "total": 1066,
-        "move": -2
+        "gw": 79,
+        "total": 1069,
+        "move": 1
       },
       {
         "mgr": "Sherwin Lee",
         "team": "soteriapsalms",
-        "gw": 50,
-        "total": 1049,
+        "gw": 56,
+        "total": 1055,
         "move": -1
       },
       {
         "mgr": "Prakash Mahtani",
         "team": "400K Redemption Arc",
-        "gw": 76,
-        "total": 1048,
+        "gw": 80,
+        "total": 1052,
         "move": 3
       },
       {
         "mgr": "Juzer Saify",
         "team": "JS FC",
-        "gw": 70,
-        "total": 1046,
+        "gw": 74,
+        "total": 1050,
         "move": -1
-      },
-      {
-        "mgr": "Sanjay Morani",
-        "team": "Xisco Inferno FC",
-        "gw": 62,
-        "total": 1035,
-        "move": 0
-      },
-      {
-        "mgr": "Edward Angkasa",
-        "team": "Juvenalis",
-        "gw": 57,
-        "total": 1035,
-        "move": -2
       },
       {
         "mgr": "Dayne De Melo",
         "team": "Gross Misconduct",
-        "gw": 69,
-        "total": 1032,
-        "move": 0
+        "gw": 77,
+        "total": 1040,
+        "move": 2
+      },
+      {
+        "mgr": "Edward Angkasa",
+        "team": "Juvenalis",
+        "gw": 60,
+        "total": 1038,
+        "move": -2
+      },
+      {
+        "mgr": "Sanjay Morani",
+        "team": "Xisco Inferno FC",
+        "gw": 64,
+        "total": 1037,
+        "move": -2
       },
       {
         "mgr": "Jonathan Lobo",
         "team": "Jonathan's Team",
-        "gw": 54,
-        "total": 1016,
+        "gw": 62,
+        "total": 1024,
         "move": 0
       },
       {
         "mgr": "Sagar Paleja",
         "team": "Jai Shree Krishna",
-        "gw": 49,
-        "total": 1009,
+        "gw": 57,
+        "total": 1017,
         "move": 0
-      },
-      {
-        "mgr": "Lavesh Punjabi",
-        "team": "Punjabi United",
-        "gw": 68,
-        "total": 1001,
-        "move": 2
-      },
-      {
-        "mgr": "Deepu Narwani",
-        "team": "FC BOSS THA",
-        "gw": 32,
-        "total": 992,
-        "move": -2
       },
       {
         "mgr": "Mohit Mirpuri",
         "team": "LION CITY BALLERS",
-        "gw": 43,
-        "total": 991,
-        "move": -1
+        "gw": 61,
+        "total": 1009,
+        "move": 1
+      },
+      {
+        "mgr": "Lavesh Punjabi",
+        "team": "Punjabi United",
+        "gw": 71,
+        "total": 1004,
+        "move": 1
+      },
+      {
+        "mgr": "Deepu Narwani",
+        "team": "FC BOSS THA",
+        "gw": 40,
+        "total": 1000,
+        "move": -3
       },
       {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
-        "gw": 49,
-        "total": 936,
+        "gw": 57,
+        "total": 944,
         "move": 0
       },
       {
         "mgr": "joachim chia",
         "team": "brotatogyokeres",
-        "gw": 46,
-        "total": 925,
+        "gw": 55,
+        "total": 934,
         "move": 0
       }
     ]
