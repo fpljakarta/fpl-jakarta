@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:10:32.606Z",
+  "updated": "2026-12-28T20:30:52.745Z",
   "standings": {
     "main": [
       {
@@ -75,8 +75,8 @@
       {
         "mgr": "Siddarth Kaul",
         "team": "sidskids",
-        "gw": 62,
-        "total": 1115,
+        "gw": 64,
+        "total": 1117,
         "move": -1
       },
       {
@@ -89,8 +89,8 @@
       {
         "mgr": "Xerxis Desai",
         "team": "Bay City Ballers",
-        "gw": 63,
-        "total": 1105,
+        "gw": 65,
+        "total": 1107,
         "move": 2
       },
       {
@@ -164,18 +164,18 @@
         "move": 7
       },
       {
+        "mgr": "Neel Dadlani",
+        "team": "NDFC",
+        "gw": 54,
+        "total": 1074,
+        "move": -3
+      },
+      {
         "mgr": "Prashan Harjani",
         "team": "Pineapple Delight",
         "gw": 65,
         "total": 1074,
         "move": 1
-      },
-      {
-        "mgr": "Neel Dadlani",
-        "team": "NDFC",
-        "gw": 53,
-        "total": 1073,
-        "move": -4
       },
       {
         "mgr": "Amrit Lakhiani",
@@ -185,18 +185,18 @@
         "move": 1
       },
       {
+        "mgr": "Indar Dhaliwal",
+        "team": "Daylight Brobbery",
+        "gw": 49,
+        "total": 1069,
+        "move": -5
+      },
+      {
         "mgr": "Vishal Lakhiani",
         "team": "Vish Fish",
         "gw": 79,
         "total": 1069,
         "move": 4
-      },
-      {
-        "mgr": "Indar Dhaliwal",
-        "team": "Daylight Brobbery",
-        "gw": 48,
-        "total": 1068,
-        "move": -6
       },
       {
         "mgr": "Win Win",
@@ -304,18 +304,18 @@
         "move": 2
       },
       {
-        "mgr": "Sagar Paleja",
-        "team": "Jai Shree Krishna",
-        "gw": 57,
-        "total": 1017,
-        "move": -1
-      },
-      {
         "mgr": "Hitesh Singh",
         "team": "Not Too Xabi",
-        "gw": 63,
-        "total": 1014,
-        "move": 1
+        "gw": 71,
+        "total": 1022,
+        "move": 2
+      },
+      {
+        "mgr": "Sagar Paleja",
+        "team": "Jai Shree Krishna",
+        "gw": 58,
+        "total": 1018,
+        "move": -2
       },
       {
         "mgr": "Mohit Mirpuri",
@@ -341,8 +341,8 @@
       {
         "mgr": "Deepu Narwani",
         "team": "FC BOSS THA",
-        "gw": 40,
-        "total": 1000,
+        "gw": 41,
+        "total": 1001,
         "move": -6
       },
       {
@@ -381,18 +381,18 @@
         "move": 0
       },
       {
+        "mgr": "Jeremy Oberoi",
+        "team": "Next Season FC",
+        "gw": 60,
+        "total": 953,
+        "move": 0
+      },
+      {
         "mgr": "Gaurav Yadav",
         "team": "Quantom of Tzolis",
         "gw": 57,
         "total": 944,
-        "move": 1
-      },
-      {
-        "mgr": "Jeremy Oberoi",
-        "team": "Next Season FC",
-        "gw": 51,
-        "total": 944,
-        "move": -1
+        "move": 0
       },
       {
         "mgr": "joachim chia",
@@ -404,8 +404,8 @@
       {
         "mgr": "Sanjev Rama",
         "team": "Jippy's",
-        "gw": 63,
-        "total": 900,
+        "gw": 65,
+        "total": 902,
         "move": 1
       },
       {
@@ -455,8 +455,8 @@
       {
         "mgr": "Xerxis Desai",
         "team": "Bay City Ballers",
-        "gw": 63,
-        "total": 1105,
+        "gw": 65,
+        "total": 1107,
         "move": 1
       },
       {
@@ -560,8 +560,8 @@
       {
         "mgr": "Sagar Paleja",
         "team": "Jai Shree Krishna",
-        "gw": 57,
-        "total": 1017,
+        "gw": 58,
+        "total": 1018,
         "move": 0
       },
       {
@@ -581,8 +581,8 @@
       {
         "mgr": "Deepu Narwani",
         "team": "FC BOSS THA",
-        "gw": 40,
-        "total": 1000,
+        "gw": 41,
+        "total": 1001,
         "move": -3
       },
       {
@@ -630,6 +630,12 @@
     null
   ],
   "motw": [
+    {
+      "gw": 17,
+      "pts": 93,
+      "winner": "Prashant Chainani",
+      "team": "HighOnHouse"
+    },
     {
       "gw": 16,
       "pts": 114,
